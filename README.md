@@ -29,3 +29,6 @@ The footer lists uniques players own that aren't in the catalog, which is your c
 - Needs Node >= 22.13 (uses built-in node:sqlite).
 - Unidentified uniques have no name in the API and are not counted until identified.
 - The OAuth and GGG API paths are written from GGG's docs but untested against the live API; first real run may need small fixes.
+
+## License
+MIT, see LICENSE. Not affiliated with Grinding Gear Games.
