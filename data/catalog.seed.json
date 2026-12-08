@@ -1,0 +1,18 @@
+{
+  "note": "TEST SEED ONLY - a tiny sample. Run `npm run import-catalog` to build the real 3.30 catalog into data/catalog.json.",
+  "items": [
+    {"name":"Headhunter","itemClass":"Belts","baseType":"Leather Belt"},
+    {"name":"Mageblood","itemClass":"Belts","baseType":"Heavy Belt"},
+    {"name":"Shavronne's Wrappings","itemClass":"Body Armours","baseType":"Occultist's Vestment"},
+    {"name":"Tabula Rasa","itemClass":"Body Armours","baseType":"Simple Robe"},
+    {"name":"Kaom's Heart","itemClass":"Body Armours","baseType":"Glorious Plate"},
+    {"name":"Atziri's Disfavour","itemClass":"Two Hand Swords","baseType":"Vaal Axe"},
+    {"name":"Doryani's Catalyst","itemClass":"Rings","baseType":"Iron Ring"},
+    {"name":"The Squire","itemClass":"Body Armours","baseType":"Latticed Ringmail"},
+    {"name":"Dying Sun","itemClass":"Shields","baseType":"Ezomyte Tower Shield"},
+    {"name":"Briskwrap","itemClass":"Body Armours","baseType":"Strapped Leather"},
+    {"name":"Ahn's Might","itemClass":"One Hand Swords","baseType":"Midnight Blade"},
+    {"name":"Starforge","itemClass":"Two Hand Swords","baseType":"Infernal Sword"},
+    {"name":"Example Item Nobody Has","itemClass":"Rings","baseType":"Iron Ring"}
+  ]
+}

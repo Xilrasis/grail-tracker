@@ -1,0 +1,29 @@
+# Edit app name, BASE_URL, LEAGUE and CONTACT_EMAIL. Secrets are set with `fly secrets set` (see DEPLOY.md).
+app = "CHANGE-ME-grail"
+primary_region = "iad"
+
+[build]
+
+[env]
+  PORT = "3000"
+  DB_PATH = "/data/grail.sqlite"
+  BASE_URL = "https://CHANGE-ME-grail.fly.dev"
+  LEAGUE = "MyGrailLeague (PL12345)"
+  CONTACT_EMAIL = "you@example.com"
+  POLL_MINUTES = "10"
+
+[mounts]
+  source = "grail_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  # The poller must keep running, so never stop or scale to zero.
+  auto_stop_machines = "off"
+  auto_start_machines = false
+  min_machines_running = 1
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"
