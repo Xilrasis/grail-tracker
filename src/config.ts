@@ -18,7 +18,7 @@ export const config = {
   clientId: e.GGG_CLIENT_ID ?? '',
   clientSecret: e.GGG_CLIENT_SECRET ?? '',
   contactEmail: e.CONTACT_EMAIL ?? 'unknown@example.com',
-  mock: e.MOCK === '1',
+  mock: e.MOCK === '1' || process.argv.includes('--mock'),
   scopes: 'account:profile account:stashes account:characters',
 };
 export const userAgent = `OAuth ${config.clientId || 'grailtracker'}/0.1.0 (contact: ${config.contactEmail})`;
